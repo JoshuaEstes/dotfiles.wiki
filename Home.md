@@ -1,4 +1,7 @@
-
+# dotFiles
+This should give you in idea of how to use all these awesome dot files =)
+# Install
+Clone the repo and run the install.sh script
 # Aliases
 ## Apache
 ### a2start
