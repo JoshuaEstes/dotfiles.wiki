@@ -1,7 +1,7 @@
 # Home
 
-* [Installation]]
-* [Updating]
+* [[Installation]]
+* [[Updating]]
 
 # References
 
