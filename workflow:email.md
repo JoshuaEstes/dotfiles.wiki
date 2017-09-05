@@ -1,12 +1,16 @@
 @TODO Document the email workflow using Mutt
 
-# Checking email
+# Checking email (CLI)
 
 * NOTE: Must be online
 
 ```bash
 offlineimap
 ```
+
+# Checking email (within Mutt)
+
+* Just hit the `~` key to check the email within that mail folder
 
 # References
 
