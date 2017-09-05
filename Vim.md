@@ -14,4 +14,4 @@
 
 ## Reference
 
-* [Vim Reference Cheat Sheet](https://gist.github.com/2627607#file_vim.md)
+* [Vim Reference Cheat Sheet](https://github.com/JoshuaEstes/CheatSheets/blob/master/vim.md)
