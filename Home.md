@@ -5,5 +5,5 @@
 
 # References
 
-* [Cheat Sheets](https://gist.github.com/2627607)
+* [Cheat Sheets](https://github.com/JoshuaEstes/CheatSheets)
 
